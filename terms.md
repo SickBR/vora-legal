@@ -7,7 +7,7 @@ permalink: /terms/
 
 [English](#english) · [Deutsch](#deutsch) · [Privacy Policy / Datenschutz](../)
 
-*Last updated / Stand: 31 October 2026*
+*Last updated / Stand: 18 November 2026*
 
 ---
 
@@ -20,7 +20,7 @@ How VORA handles personal data is explained in the [Privacy Policy](../).
 
 ### 1. Who offers VORA
 
-VORA is operated by Justin Dennis Blawat. Contact: [blawatjustin@gmail.com](mailto:blawatjustin@gmail.com).
+VORA is operated by Justin Dennis Blawat. Contact: [justin@vorapulse.de](mailto:justin@vorapulse.de).
 VORA is a free service. It is not affiliated with, endorsed by or sponsored by Discord Inc.
 
 ### 2. Who may use VORA
@@ -86,7 +86,7 @@ change, the new version applies to you.
 ### 11. Law and contact
 
 German law applies, except where mandatory consumer protection rules of your country of residence say otherwise.
-Questions: [blawatjustin@gmail.com](mailto:blawatjustin@gmail.com).
+Questions: [justin@vorapulse.de](mailto:justin@vorapulse.de).
 
 ---
 
@@ -99,7 +99,7 @@ stimmst du ihnen zu. Wie VORA mit personenbezogenen Daten umgeht, steht in der [
 
 ### 1. Wer VORA anbietet
 
-VORA wird von Justin Dennis Blawat betrieben. Kontakt: [blawatjustin@gmail.com](mailto:blawatjustin@gmail.com).
+VORA wird von Justin Dennis Blawat betrieben. Kontakt: [justin@vorapulse.de](mailto:justin@vorapulse.de).
 VORA ist ein kostenloser Dienst. Er steht in keiner Verbindung zu Discord Inc., wird nicht von Discord unterstützt oder gesponsert.
 
 ### 2. Wer VORA nutzen darf
@@ -167,4 +167,4 @@ Wir können diese Bedingungen ändern, zum Beispiel wenn neue Funktionen dazukom
 ### 11. Recht und Kontakt
 
 Es gilt deutsches Recht, soweit nicht zwingende Verbraucherschutzvorschriften deines Wohnsitzlandes etwas anderes bestimmen.
-Fragen: [blawatjustin@gmail.com](mailto:blawatjustin@gmail.com).
+Fragen: [justin@vorapulse.de](mailto:justin@vorapulse.de).

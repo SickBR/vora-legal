@@ -6,7 +6,7 @@ title: VORA – Privacy Policy / Datenschutzerklärung
 
 [English](#english) · [Deutsch](#deutsch) · [Terms of Service / Nutzungsbedingungen](terms/)
 
-*Last updated / Stand: 1 November 2026*
+*Last updated / Stand: 18 November 2026*
 
 ---
 
@@ -20,7 +20,7 @@ giveaways, the game VORA World, a server log and welcome messages. This page exp
 ### Who is responsible?
 
 Justin Dennis Blawat, operator of VORA
-Contact for privacy questions: [blawatjustin@gmail.com](mailto:blawatjustin@gmail.com)
+Contact for privacy questions: [justin@vorapulse.de](mailto:justin@vorapulse.de)
 
 For everything Discord itself stores, [Discord's Privacy Policy](https://discord.com/privacy) applies.
 
@@ -105,7 +105,7 @@ tickets and assigning roles. The legal basis is the legitimate interest in a saf
 ### Your rights
 
 You have the right of access, rectification, erasure, restriction of processing and objection. Write to
-[blawatjustin@gmail.com](mailto:blawatjustin@gmail.com) and include your Discord ID. You can also lodge a
+[justin@vorapulse.de](mailto:justin@vorapulse.de) and include your Discord ID. You can also lodge a
 complaint with a data protection supervisory authority.
 
 ---
@@ -120,7 +120,7 @@ Giveaways, das Spiel VORA World, ein Server-Log und Willkommensnachrichten. Dies
 ### Wer ist verantwortlich?
 
 Justin Dennis Blawat, Betreiber von VORA
-Kontakt für Datenschutzfragen: [blawatjustin@gmail.com](mailto:blawatjustin@gmail.com)
+Kontakt für Datenschutzfragen: [justin@vorapulse.de](mailto:justin@vorapulse.de)
 
 Für alles, was Discord selbst speichert, gilt die [Datenschutzerklärung von Discord](https://discord.com/privacy).
 
@@ -211,5 +211,5 @@ Interesse an einem sicheren und organisierten Server (Art. 6 Abs. 1 lit. f DSGVO
 ### Deine Rechte
 
 Du hast das Recht auf Auskunft, Berichtigung, Löschung, Einschränkung der Verarbeitung und Widerspruch.
-Schreib dazu an [blawatjustin@gmail.com](mailto:blawatjustin@gmail.com) und nenne deine Discord-ID. Du kannst
+Schreib dazu an [justin@vorapulse.de](mailto:justin@vorapulse.de) und nenne deine Discord-ID. Du kannst
 dich außerdem bei einer Datenschutz-Aufsichtsbehörde beschweren.
