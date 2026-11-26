@@ -6,7 +6,7 @@ title: VORA – Privacy Policy / Datenschutzerklärung
 
 [English](#english) · [Deutsch](#deutsch) · [Terms of Service / Nutzungsbedingungen](terms/)
 
-*Last updated / Stand: 18 November 2026*
+*Last updated / Stand: 26 November 2026*
 
 ---
 
@@ -35,6 +35,7 @@ hosting provider Bot-Hosting.net, which runs VORA for the operator and can techn
 | Tickets | Discord ID of the opener and the staff member, category, **the description that was entered**, reason for closing, times |
 | Role menus & auto role | Role and channel IDs, titles, labels and emojis of the menus |
 | Settings | Channel IDs for log and welcome message, the welcome text, the language, retention periods |
+| Change log of the settings | Who (Discord ID) changed which setting and when, whether via `/vora` or the dashboard on vorapulse.de, and the change itself (the same text as in the server log). Visible to the server team on the dashboard ("Changes") |
 | AutoMod: Discord's rules (only if turned on) | Nothing at VORA: the rules, including a custom word list, are stored by Discord |
 | AutoMod: VORA's own checks (only if turned on) | Settings (thresholds, penalty steps, allowed websites, exempt roles and channels). A violation is stored like any warning as a case: Discord ID, reason (e.g. "AutoMod: caps spam"), time and weight (1 to 3). **The message text is not stored.** The same retention periods apply as for all cases |
 | VORA World (only if turned on and used) | **One account per person for all servers:** Discord ID, Lumen (cash and bank), daily streak, character, clothes and other items (owned, equipped, when received), housing (where someone lives, bought homes, rent due and unpaid rent, lock after an eviction, the furniture level per home and since when an own home is let out), for events (e.g. Neon Winter) the collected event points, when the last door was opened, the event tasks of the day (counter when assigned, claimed) and whether leftover points were already exchanged for Lumen, in the adventure health (with a timestamp for healing), reputation, unlocked level, equipped gear, the inventory (resources, medkits, built gear) and a running run (rooms, loot, enemy) until it ends, starter quests (which were claimed, simple counters such as "meals eaten" or "total wages"), a short pose (e.g. after eating), an open random event until you decide and counters of your decisions, a running minigame until it ends, when each minigame can be played again and how many were played and won, the daily and weekly tasks of the current period (counter at assignment, claimed), claimed achievement tiers (with time) and the chosen title, unopened chests per type, the number of shards and prisms, the hair color and how often it was changed, only if reminders by DM are turned on: the server for the link, what was last reported and how many reminders came today, job, skills, needs, bank card and statement (last 50 bookings). Also on which servers the person plays (only server and Discord ID, for the "this server" leaderboard) and when they last played (for the deletion period). No message contents |
@@ -79,6 +80,7 @@ tickets and assigning roles. The legal basis is the legitimate interest in a saf
 - **Running temporary bans** (Discord ID, case number, end) are deleted as soon as VORA has lifted the ban or the person
   was unbanned or permanently banned before, at the latest with the server's data.
 - Settings, role menus and XP stay as long as VORA is on the server.
+- **Change log of the settings:** each entry is deleted automatically after **90 days**; at most the newest 500 entries per server are kept. It is also deleted with the server's data.
 - **Giveaways:** VORA deletes the list of who takes part **7 days after the end** (until then the team can draw again).
   The finished giveaway with its winners is kept as long as the server's moderation cases, **at most 1 year** (even if
   the server never deletes cases). A draft that was never started is deleted after 7 days. If the team deletes a giveaway,
@@ -136,6 +138,7 @@ gehosteten Daten zugreifen kann.
 | Tickets | Discord-ID von Ersteller und Bearbeiter, Kategorie, **die eingegebene Beschreibung**, Grund beim Schließen, Zeitpunkte |
 | Rollenmenüs & Autorole | Rollen- und Kanal-IDs, Titel, Beschriftungen und Emojis der Menüs |
 | Einstellungen | Kanal-IDs für Log und Begrüßung, der Begrüßungstext, die Sprache, Aufbewahrungsfristen |
+| Änderungsprotokoll der Einstellungen | Wer (Discord-ID) wann welche Einstellung geändert hat, ob über `/vora` oder das Dashboard auf vorapulse.de, und die Änderung selbst (derselbe Text wie im Server-Log). Sichtbar für das Server-Team im Dashboard („Änderungen“) |
 | AutoMod: Discords Regeln (nur wenn eingeschaltet) | Nichts bei VORA: Die Regeln samt eigener Wortliste liegen bei Discord |
 | AutoMod: VORAs eigene Prüfung (nur wenn eingeschaltet) | Einstellungen (Schwellen, Strafleiter, erlaubte Internet-Seiten, Ausnahme-Rollen und -Kanäle). Ein Verstoß wird wie jede Verwarnung als Fall gespeichert: Discord-ID, Grund (z. B. „AutoMod: Caps-Spam“), Zeitpunkt und Gewicht (1 bis 3). **Der Nachrichtentext wird nicht gespeichert.** Es gelten dieselben Fristen wie für alle Fälle |
 | VORA World (nur wenn eingeschaltet und genutzt) | **Ein Konto pro Person für alle Server:** Discord-ID, Lumen (Bargeld und Bank), tägliche Serie, Charakter, Kleidung und andere Teile (Besitz, ausgerüstet, Erhalt-Zeitpunkt), Wohnen (wo man wohnt, gekaufte Immobilien, Fälligkeit und offene Miete, Sperre nach einem Rauswurf, die Einrichtungsstufe je Wohnung und seit wann eine eigene Wohnung vermietet ist), bei Events (z. B. Neon-Winter) die gesammelten Event-Punkte, wann die letzte Tür geöffnet wurde, die Event-Aufgaben des Tages (Zählerstand beim Zuteilen, abgeholt) und ob übrige Punkte schon in Lumen umgetauscht wurden, im Abenteuer Leben (mit Zeitpunkt für die Heilung), Ruf, freigeschaltete Ebene, angelegte Ausrüstung, das Inventar (Ressourcen, Medkits, gebaute Ausrüstung) und ein laufender Lauf (Räume, Beute, Gegner) bis zu seinem Ende, Start-Aufgaben (welche abgeholt, einfache Zähler wie „gegessen“ oder „Lohn gesamt“), kurze Pose (z. B. nach dem Essen), ein offenes Zufallsereignis bis zur Entscheidung und Zähler der Entscheidungen, ein laufendes Minispiel bis zum Ende, wann jedes Minispiel wieder geht und wie viele man gespielt und gewonnen hat, die Tages- und Wochen-Aufgaben des aktuellen Zeitraums (Zählerstand beim Zuteilen, abgeholt), abgeholte Erfolgsstufen (mit Zeitpunkt) und der gewählte Titel, ungeöffnete Truhen je Art, die Zahl der Splitter und Prismen, die Haarfarbe und wie oft gefärbt wurde, nur bei eingeschalteten Erinnerungen per DM: der Server für den Link, was zuletzt gemeldet wurde und wie viele Erinnerungen heute kamen, Job, Fähigkeiten, Versorgung, Bankkarte und Kontoauszug (letzte 50 Buchungen). Dazu, auf welchen Servern die Person spielt (nur Server- und Discord-ID, für die Rangliste „Dieser Server“), und wann sie zuletzt gespielt hat (für die Löschfrist). Kein Nachrichteninhalt |
@@ -181,6 +184,7 @@ Interesse an einem sicheren und organisierten Server (Art. 6 Abs. 1 lit. f DSGVO
 - **Laufende Tempbans** (Discord-ID, Fallnummer, Ende) werden gelöscht, sobald VORA den Bann aufgehoben hat, die Person
   vorher entbannt oder dauerhaft gebannt wurde, spätestens mit den Daten des Servers.
 - Einstellungen, Rollenmenüs und XP bleiben, solange VORA auf dem Server ist.
+- **Änderungsprotokoll der Einstellungen:** Jeder Eintrag wird nach **90 Tagen** automatisch gelöscht; je Server bleiben höchstens die 500 neuesten. Mit den Daten des Servers verschwindet es ebenfalls.
 - **Giveaways:** Die Liste, wer mitmacht, löscht VORA **7 Tage nach dem Ende** (bis dahin kann das Team neu auslosen).
   Das beendete Giveaway mit den Gewinnern bleibt so lange wie die Moderationsfälle des Servers, **höchstens 1 Jahr**
   (auch wenn der Server Fälle nie löschen lässt). Ein nie gestarteter Entwurf wird nach 7 Tagen gelöscht. Löscht das Team
